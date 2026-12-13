@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-Y01qjW3KRCwfcwu4GI587Qd6Om5A6Y/uXLjlQ2XTU0E=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-o4wr8l+SozaXnyGtn0AeIMnLI+NHn8ARoel8ndJYM7M=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>New Smile — Dr. Nouis Souhila | عيادة طب وجراحة الأسنان في بريكة</title>
 <meta name="description" content="عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف: 0659 27 68 67 — ولأي استفسار راسلنا عبر واتساب: 0563 26 70 59." />
@@ -1184,9 +1184,10 @@ html[dir="ltr"] .hero-overlay { background:
     <div class="vd-grid">
       <div class="vd-player" id="vdPlayer">
         <div class="vd-frame" data-crop="fb">
-          <video id="vdVideo" playsinline preload="metadata" disablepictureinpicture>
-            <source src="assets/videos/clinic-review.mp4#t=0.5" type="video/mp4" />
-          </video>
+          <!-- Loaded on demand: no video bytes are downloaded until the visitor presses play.
+               poster = still of the 0.5 s frame (assets/videos/clinic-review-poster.jpg, 716 × 1216). -->
+          <video id="vdVideo" playsinline preload="none" disablepictureinpicture
+                 poster="assets/videos/clinic-review-poster.jpg" data-src="assets/videos/clinic-review.mp4#t=0.5"></video>
         </div>
         <button class="vd-play" id="vdPlay" type="button" data-i18n-attr="aria-label:testimonials.play">
           <span><svg aria-hidden="true"><use href="#i-play"/></svg></span>
@@ -2642,8 +2643,19 @@ function initVideo() {
     mute.setAttribute('aria-label', t(v.muted ? 'testimonials.unmute' : 'testimonials.mute'));
     mute.querySelector('use').setAttribute('href', v.muted ? '#i-muted' : '#i-volume');
   };
+  /* attach the video file only on the first play request (keeps the initial page load light) */
+  const ensureSrc = () => {
+    if (!v.dataset.src) return;
+    const src = document.createElement('source');
+    src.src = v.dataset.src; src.type = 'video/mp4';
+    src.addEventListener('error', () => $('#video')?.remove());
+    v.removeAttribute('data-src');
+    v.preload = 'auto';
+    v.appendChild(src);
+    v.load();
+  };
   const toggle = () => {
-    if (v.paused || v.ended) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+    if (v.paused || v.ended) { ensureSrc(); const p = v.play(); if (p && p.catch) p.catch(() => {}); }
     else v.pause();
   };
   big.addEventListener('click', toggle);
@@ -2659,7 +2671,7 @@ function initVideo() {
   };
   v.addEventListener('timeupdate', progress);
   v.addEventListener('loadedmetadata', progress);
-  bar.addEventListener('input', () => { if (v.duration) v.currentTime = (bar.value / 1000) * v.duration; progress(); });
+  bar.addEventListener('input', () => { ensureSrc(); if (v.duration) v.currentTime = (bar.value / 1000) * v.duration; progress(); });
   /* pause automatically when the player scrolls out of view */
   new IntersectionObserver(([e]) => { if (!e.isIntersecting && !v.paused) v.pause(); }, { threshold: 0.1 }).observe(wrap);
   sync();
@@ -2930,7 +2942,6 @@ initLightbox();
 initBeforeAfter();
 initVideo();
 initReviews();
-$('#vdVideo source')?.addEventListener('error', () => $('#video')?.remove());
 initFaq();
 initLocation();
 initHeroParallax();
