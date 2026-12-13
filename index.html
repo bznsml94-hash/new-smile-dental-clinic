@@ -2,10 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-4TpezaiG3Lx392fFmjlZIJcQauNeT4pA9R1kEzjWW0E=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-RihoxtzbkNw2VGboX/TSYmOPEimwE+Oyw1znCKzNLOw=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>New Smile — Dr. Nouis Souhila | عيادة طب وجراحة الأسنان في بريكة</title>
-<meta name="description" content="عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف ولأي استفسار راسلنا عبر واتساب: 0659 27 68 67." />
+<meta name="description" content="عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف: 0659 27 68 67 — ولأي استفسار راسلنا عبر واتساب: 0563 26 70 59." />
 <meta name="theme-color" content="#13294b" />
 <!-- Social sharing preview -->
 <meta property="og:type" content="website" />
@@ -1292,7 +1292,7 @@ html[dir="ltr"] .hero-overlay { background:
           <div class="loc-map-canvas" id="locMap" dir="ltr" role="region" data-i18n-attr="aria-label:location.mapTitle"></div>
           <a class="loc-map-card" id="locMapCard" target="_blank" rel="noopener noreferrer">
             <strong><span data-i18n="location.btn"></span><svg aria-hidden="true"><use href="#i-external"/></svg></strong>
-            <bdi dir="ltr">New Smile — Dr. Nouis Souhila · 99G9+HH, Barika</bdi>
+            <bdi dir="ltr">Dental clinic New Smile . Dr. Nouis Souhila · 99G9+HH, Barika</bdi>
             <bdi dir="ltr">0659 27 68 67</bdi>
           </a>
           <p class="loc-hint" id="locHint" aria-hidden="true"></p>
@@ -1418,8 +1418,10 @@ const CLINIC = {
   /* ▶ PHONE / WHATSAPP — index 0 is the main booking number.
        wa = international format, digits only (213 = Algeria, without the leading 0). */
   phones: [
-    { display: '0659 27 68 67', tel: '+213659276867', wa: '213659276867' },
+    { display: '0659 27 68 67', tel: '+213659276867' },
   ],
+  /* ▶ WHATSAPP — inquiries only (not bookings). Every WhatsApp button opens this chat with this message. */
+  whatsapp: { number: '213563267059', display: '0563 26 70 59', text: 'سلام عليكم لدي استفسار' },
   /* ▶ SOCIAL MEDIA — add the clinic's links here later, e.g.
        { key: 0, href: 'https://www.facebook.com/...' }  (label = footer.social[0])
        { key: 1, href: 'https://www.instagram.com/...' } (label = footer.social[1])
@@ -1507,7 +1509,7 @@ const I18N = {
   ar: {
     meta: {
       title: 'New Smile — Dr. Nouis Souhila | عيادة طب وجراحة الأسنان في بريكة',
-      description: 'عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف ولأي استفسار راسلنا عبر واتساب: ⁦0659 27 68 67⁩.',
+      description: 'عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف: ⁦0659 27 68 67⁩ — ولأي استفسار راسلنا عبر واتساب: ⁦0563 26 70 59⁩.',
     },
     brand: { name: 'New Smile', home: 'New Smile — الصفحة الرئيسية' },
     lang: { short: 'FR', label: 'Passer au français' },
@@ -1538,7 +1540,7 @@ const I18N = {
         { brand: 'الحشوات', title: 'ترميم الأسنان المكسورة', cta: 'شاهد الحالة', alt: 'حالة ترميم أسنان أمامية بالحشوات' },
       ],
       waTitle: 'تواصل عبر واتساب',
-      waDesc: '⁦0659 27 68 67⁩ — راسلنا لأي استفسار',
+      waDesc: '⁦0563 26 70 59⁩ — راسلنا لأي استفسار',
     },
     about: {
       eyebrow: 'تعرّف على الطبيبة',
@@ -1659,7 +1661,7 @@ const I18N = {
       copyFail: 'تعذّر النسخ',
       mapTitle: 'خريطة موقع عيادة New Smile في بريكة',
       recenter: 'العودة إلى موقع العيادة',
-      popupTitle: 'New Smile',
+      popupTitle: 'Dental clinic New Smile . Dr. Nouis Souhila',
       popup: 'د. نويس سهيلة — شارع الأمراء، 23 طريق بسكرة، بريكة',
       fallback: 'شارع الأمراء، 23 طريق بسكرة، بريكة — إن لم تظهر الخريطة استخدم زر «فتح في خرائط Google».',
     },
@@ -1688,7 +1690,7 @@ const I18N = {
   fr: {
     meta: {
       title: 'New Smile — Dr. Nouis Souhila | Cabinet dentaire à Barika',
-      description: 'Cabinet dentaire New Smile, sous la direction du Dr Nouis Souhila à Barika (route de Biskra) : soins complets, orthodontie, blanchiment, obturations, esthétique, détartrage et soins pour enfants et adultes. Rendez-vous par téléphone, questions sur WhatsApp : 0659 27 68 67.',
+      description: 'Cabinet dentaire New Smile, sous la direction du Dr Nouis Souhila à Barika (route de Biskra) : soins complets, orthodontie, blanchiment, obturations, esthétique, détartrage et soins pour enfants et adultes. Rendez-vous par téléphone : 0659 27 68 67 — questions sur WhatsApp : 0563 26 70 59.',
     },
     brand: { name: 'New Smile', home: 'New Smile — accueil' },
     lang: { short: 'ع', label: 'التبديل إلى العربية' },
@@ -1718,7 +1720,7 @@ const I18N = {
         { brand: 'Obturations', title: 'Restaurer les dents cassées', cta: 'Voir le cas', alt: 'Cas de restauration de dents antérieures' },
       ],
       waTitle: 'Contact WhatsApp',
-      waDesc: '0659 27 68 67 — écrivez-nous pour toute question',
+      waDesc: '0563 26 70 59 — écrivez-nous pour toute question',
     },
     about: {
       eyebrow: 'Votre dentiste',
@@ -1839,7 +1841,7 @@ const I18N = {
       copyFail: 'Copie impossible',
       mapTitle: 'Carte du cabinet New Smile à Barika',
       recenter: 'Revenir au cabinet',
-      popupTitle: 'New Smile',
+      popupTitle: 'Dental clinic New Smile . Dr. Nouis Souhila',
       popup: 'Dr Nouis Souhila — Rue des Émirs, 23 route de Biskra, Barika',
       fallback: 'Rue des Émirs, 23 route de Biskra, Barika — si la carte ne s’affiche pas, utilisez « Ouvrir dans Google Maps ».',
     },
@@ -1895,15 +1897,10 @@ fitRem();
 addEventListener('resize', fitRem);
 
 /* ---------- WhatsApp links ---------- */
-/* data-wa="" → booking message · "service:i" → booking for service i · "surgery" · "inquiry".
-   data-wa-num="1" sends to the second number (default = CLINIC.phones[0]). */
-function waHref(spec = '', num = 0) {
-  const phone = (CLINIC.phones[num] && CLINIC.phones[num].wa) ? CLINIC.phones[num] : CLINIC.phones[0];
-  const [kind, i] = String(spec).split(':');
-  let msg = t('wa.general');
-  if (kind === 'service') msg = t('wa.service').replace('{s}', t(`services.items.${i}.title`));
-  else if (kind === 'inquiry') msg = t('wa.inquiry');
-  return `https://wa.me/${phone.wa}?text=${encodeURIComponent(msg)}`;
+/* Every WhatsApp link → CLINIC.whatsapp (inquiries): https://wa.me/213563267059?text=سلام عليكم لدي استفسار */
+function waHref() {
+  const w = CLINIC.whatsapp;
+  return `https://wa.me/${w.number}?text=${encodeURIComponent(w.text)}`;
 }
 /* guarantee every WhatsApp link opens in a new tab safely */
 const waSafe = (el) => { el.target = '_blank'; el.rel = 'noopener noreferrer'; };
@@ -2167,7 +2164,7 @@ function renderStatic() {
     </div>`;
   }).join('');
 
-  /* booking: both phone numbers, each with call + WhatsApp */
+  /* booking: phone number(s) with call, then the WhatsApp number (inquiries) */
   $('#locPhones').innerHTML = CLINIC.phones.map((p, i) => `
     <div class="loc-phone">
       <a class="loc-link" href="tel:${p.tel}" dir="ltr">${esc(p.display)}</a>
@@ -2175,7 +2172,13 @@ function renderStatic() {
         <a class="loc-mini" href="tel:${p.tel}" data-aria="location.callAria" data-num="${esc(p.display)}"><svg aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="location.call"></span></a>
         ${p.wa ? `<a class="loc-mini loc-mini--wa" data-wa="" data-wa-num="${i}" data-aria="location.waAria" data-num="${esc(p.display)}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="location.whatsapp"></span></a>` : ''}
       </span>
-    </div>`).join('');
+    </div>`).join('') + `
+    <div class="loc-phone">
+      <bdi class="loc-link" dir="ltr">${esc(CLINIC.whatsapp.display)}</bdi>
+      <span class="loc-phone-act">
+        <a class="loc-mini loc-mini--wa" data-wa="" data-aria="location.waAria" data-num="${esc(CLINIC.whatsapp.display)}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="location.whatsapp"></span></a>
+      </span>
+    </div>`;
 
   /* footer lists */
   const svcAnchors = ['#services', '#services', '#services', '#services'];
@@ -2219,7 +2222,7 @@ function applyLang(lang) {
       if (a && k) el.setAttribute(a.trim(), t(k.trim()));
     });
   });
-  $$('[data-wa]').forEach((el) => { el.href = waHref(el.dataset.wa, +(el.dataset.waNum || 0)); waSafe(el); });
+  $$('[data-wa]').forEach((el) => { el.href = waHref(); waSafe(el); });
   $$('[data-aria]').forEach((el) => el.setAttribute('aria-label', t(el.dataset.aria).replace('{s}', el.dataset.num || '')));
   langHooks.forEach((fn) => fn());
   try { localStorage.setItem('newsmile-lang', lang); } catch (e) {}
