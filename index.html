@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-GKndXgKhKOclY8xq2h3EzKRXHw9YeVsNlGQ86iVyTTY=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K11LsS76CkOktCKopY2dt89cvHnxo1SDyNIJ5oYpuyY=' 'sha256-LWX7vgDi66tYdQYdMYKhTcEsbZbviDx3pQkpehyeBCg=' 'sha256-drigijk0x+1Q0d/reHgTWvC9mR6W0bmWgdxD8K/2e5k=' 'sha256-QY0/0txUO8TeR+8BxC6SpkOP9RA15HmaMSB6pWtGVsM=' https://unpkg.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://tile.openstreetmap.org https://unpkg.com; media-src 'self'; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>New Smile — Dr. Nouis Souhila | عيادة طب وجراحة الأسنان في بريكة</title>
 <meta name="description" content="عيادة نيو سمايل لطب وجراحة الأسنان تحت إشراف الدكتورة نويس سهيلة في بريكة (طريق بسكرة): رعاية شاملة، تقويم وتبييض الأسنان، حشوات، تجميل، وتنظيف وعناية للأطفال والبالغين. احجز بالهاتف: 0659 27 68 67 — ولأي استفسار راسلنا عبر واتساب: 0563 26 70 59." />
@@ -978,10 +978,10 @@ html[dir="ltr"] .hero-overlay { background:
 .rvs-sub { max-width:36rem; margin-top:1rem; font-size:.95rem; line-height:1.7; color:var(--ink-soft); }
 .rvs-viewport { direction:ltr; margin-top:2.75rem; overflow:hidden; -webkit-mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); mask-image:linear-gradient(to right, transparent, #000 7%, #000 93%, transparent); }
 .rvs-track { display:flex; align-items:center; width:max-content; padding:1rem 0 2rem; animation:rvs-loop var(--rvs-dur, 36s) linear infinite; }
-.rvs-viewport:hover .rvs-track, .rvs-viewport:focus-within .rvs-track { animation-play-state:paused; }
+@media (hover:hover) and (pointer:fine) { .rvs-viewport:hover .rvs-track { animation-play-state:paused; } }
 @keyframes rvs-loop { to { transform:translateX(-50%); } }
-.rvs-card { flex:none; width:20rem; height:12.5rem; margin-right:1.25rem; padding:1.2rem 1.3rem; display:flex; flex-direction:column; gap:.85rem; text-align:start; border-radius:1.25rem; background:#fff; border:1px solid var(--hairline); box-shadow:0 18px 40px -28px rgba(19,41,75,.45); cursor:zoom-in; font-family:"IBM Plex Sans Arabic", "Onest", system-ui, sans-serif; transition:transform .35s var(--ease-expo), box-shadow .35s var(--ease-expo); }
-.rvs-card:hover { transform:translateY(-4px); box-shadow:0 26px 50px -28px rgba(19,41,75,.55); }
+.rvs-card { flex:none; width:20rem; height:12.5rem; margin-right:1.25rem; padding:1.2rem 1.3rem; display:flex; flex-direction:column; gap:.85rem; text-align:start; border-radius:1.25rem; background:#fff; border:1px solid var(--hairline); box-shadow:0 18px 40px -28px rgba(19,41,75,.45); font-family:"IBM Plex Sans Arabic", "Onest", system-ui, sans-serif; transition:transform .35s var(--ease-expo), box-shadow .35s var(--ease-expo); }
+@media (hover:hover) and (pointer:fine) { .rvs-card:hover { transform:translateY(-4px); box-shadow:0 26px 50px -28px rgba(19,41,75,.55); } }
 .rvs-top { display:flex; align-items:center; gap:.75rem; width:100%; }
 .rvs-av { width:2.75rem; height:2.75rem; flex:none; border-radius:50%; overflow:hidden; display:grid; place-items:center; background:var(--brand); color:#fff; font-weight:600; font-size:1.1rem; }
 .rvs-av img { width:100%; height:100%; object-fit:cover; }
@@ -993,7 +993,6 @@ html[dir="ltr"] .hero-overlay { background:
 .rvs-text { font-size:.95rem; line-height:1.75; color:#2b3340; display:-webkit-box; -webkit-line-clamp:4; line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
 @media (max-width:639px) { .rvs-card { width:16rem; height:12rem; margin-right:1rem; padding:1rem 1.1rem; } .rvs-text { font-size:.9rem; } }
 @media (prefers-reduced-motion:reduce) { .rvs-track { animation:none; } .rvs-viewport { overflow-x:auto; } }
-#lbImg { background:#fff; }
 </style>
 <noscript><style>.loader{display:none}</style></noscript>
 <!-- Leaflet (interactive OpenStreetMap map in the location section) -->
@@ -1608,7 +1607,7 @@ const I18N = {
     reviews: {
       eyebrow: 'آراء المرضى',
       title: 'ماذا يقول مرضانا',
-      sub: 'تعليقات حقيقية من صفحة العيادة على فيسبوك — اضغط على أي تعليق لعرض لقطته الأصلية.',
+      sub: 'تعليقات حقيقية من صفحة العيادة على فيسبوك.',
       source: 'فيسبوك',
     },
     faq: {
@@ -1788,7 +1787,7 @@ const I18N = {
     reviews: {
       eyebrow: 'Avis des patients',
       title: 'Ce que disent nos patients',
-      sub: 'De vrais commentaires laissés sur la page Facebook du cabinet — touchez un avis pour voir la capture originale.',
+      sub: 'De vrais commentaires laissés sur la page Facebook du cabinet.',
       source: 'Facebook',
     },
     faq: {
@@ -2376,7 +2375,6 @@ function initCollection() {
 
 /* ---------- Lightbox (case gallery + X-rays) ---------- */
 const LB_SETS = {
-  reviews: () => $$('#rvsTrack .rvs-card:not([aria-hidden])').map((b) => { const r = MEDIA.reviews[+b.dataset.rv]; return { src: r.shot, title: r.name, meta: t('reviews.source') }; }),
   wisdom: () => MEDIA.wisdom.map((w, i) => ({ src: w.src, title: t(`surgery.slides.${i}.cap`), meta: t(w.after ? 'surgery.after' : 'surgery.before') })),
 };
 /* ---------- Patient reviews strip (endless horizontal marquee of review cards) ---------- */
@@ -2385,16 +2383,16 @@ function initReviews() {
   if (!track) return;
   const list = MEDIA.reviews.filter((r) => r && r.text);
   if (!list.length) { $('#reviews')?.remove(); return; }
-  const card = (i, dup) => `<button class="rvs-card" type="button" dir="rtl" data-rv="${i}" data-lb="reviews:${i}"${dup ? ' tabindex="-1" aria-hidden="true"' : ''}>
+  const card = (i, dup) => `<article class="rvs-card" dir="rtl" data-rv="${i}"${dup ? ' aria-hidden="true"' : ''}>
       <span class="rvs-top">
         <span class="rvs-av"><img alt="" decoding="async" draggable="false" /></span>
         <span class="rvs-who"><strong><bdi class="rvs-name"></bdi></strong><span class="rvs-src"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span class="rvs-src-t"></span></span></span>
         <svg class="rvs-fb" aria-hidden="true"><use href="#i-facebook"/></svg>
       </span>
       <span class="rvs-text"></span>
-    </button>`;
+    </article>`;
   /* each half of the loop repeats the list until it is wider than any screen (~12 cards);
-     the second half is an exact copy, so the loop is seamless. Only the first copy is focusable. */
+     the second half is an exact copy (hidden from screen readers), so the loop is seamless. */
   const reps = Math.max(1, Math.ceil(12 / list.length));
   track.innerHTML = Array.from({ length: reps * 2 }, (_, c) => list.map((r, i) => card(MEDIA.reviews.indexOf(r), c > 0)).join('')).join('');
   $$('.rvs-card', track).forEach((b) => {
@@ -2406,15 +2404,8 @@ function initReviews() {
     img.addEventListener('error', () => { av.textContent = [...r.name.trim()][0] || '•'; av.classList.add('is-initial'); }, { once: true });
     img.src = r.avatar || '';
   });
-  /* lightbox index = position among the first copy */
-  const order = list.map((r) => String(MEDIA.reviews.indexOf(r)));
-  $$('.rvs-card', track).forEach((b) => { b.dataset.lb = 'reviews:' + order.indexOf(b.dataset.rv); });
   const sync = () => {
-    $$('.rvs-card', track).forEach((b) => {
-      const r = MEDIA.reviews[+b.dataset.rv];
-      b.querySelector('.rvs-src-t').textContent = t('reviews.source');
-      if (!b.hasAttribute('aria-hidden')) b.setAttribute('aria-label', `${r.name} — ${t('reviews.source')}: ${r.text}`);
-    });
+    $$('.rvs-src-t', track).forEach((el) => { el.textContent = t('reviews.source'); });
   };
   track.style.setProperty('--rvs-dur', list.length * reps * 7 + 's');
   sync();
